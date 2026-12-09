@@ -127,7 +127,6 @@ main {
   }
 
   .site-header {
-    position: relative;
     flex-direction: row;
     align-items: center;
     gap: 16px;

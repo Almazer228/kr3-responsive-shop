@@ -149,7 +149,6 @@ header {
   width: 100%;
   max-width: var(--container-width);
   min-height: 90px;
-  margin: 0 auto;
   padding: 0 24px;
 }
 
@@ -164,6 +163,7 @@ header {
   color: var(--color-text);
   text-decoration: none;
   white-space: nowrap;
+
 }
 
 /* Контейнер меню */
